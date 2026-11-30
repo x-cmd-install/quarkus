@@ -14,14 +14,14 @@ x install quarkus
 
 ## Code insight
 
-Total: **1,904,703** lines of code across **28541** files in the top 5 languages.
+Total: **1,905,000** lines of code across **28551** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,444,783 | 192,226 | 308,008 | 23835 |
-| Xml | 168,172 | 3,029 | 8,323 | 2169 |
-| AsciiDoc | 128,463 | 3,154 | 41,800 | 372 |
-| JavaScript | 43,894 | 1,548 | 3,499 | 2060 |
+| Java | 1,445,292 | 192,233 | 308,109 | 23845 |
+| Xml | 167,989 | 3,029 | 8,322 | 2169 |
+| AsciiDoc | 128,463 | 3,154 | 41,801 | 372 |
+| JavaScript | 43,865 | 1,548 | 3,499 | 2060 |
 | Json | 40,094 | 0 | 7 | 105 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.0.1` (2026-11-25)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 16,009 · **Forks**: 3,385 · **Open issues**: 21,756 · **Contributors**: 1,307
+- **Stars**: 16,013 · **Forks**: 3,387 · **Open issues**: 21,759 · **Contributors**: 1,308
 
 ## Totals (cumulative)
 
-- **Releases**: 531 · **Merged PRs**: 28688 · **Open PRs**: 467 · **Closed issues**: 19298 · **Open issues**: 2458 · **Commits**: 64474
+- **Releases**: 531 · **Merged PRs**: 28703 · **Open PRs**: 467 · **Closed issues**: 19314 · **Open issues**: 2445 · **Commits**: 64505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 6 | 415 | 117 | 147 | 166 | 674 |
-| last60d | 2026-09-30 | 15 | 835 | 178 | 351 | 277 | 1548 |
-| 90d | 2026-08-31 | 24 | 1251 | 277 | 433 | 315 | 2268 |
-| last180d | 2026-06-02 | 48 | 2206 | 340 | 711 | 419 | 4314 |
-| 360d | 2025-12-04 | 94 | 3917 | 392 | 1342 | 602 | 8087 |
-| last720d | 2024-12-09 | 100 | 7033 | 417 | 3021 | 932 | 15110 |
+| 30d | 2026-10-31 | 6 | 422 | 119 | 155 | 158 | 705 |
+| last60d | 2026-10-01 | 11 | 838 | 176 | 351 | 264 | 1580 |
+| 90d | 2026-09-01 | 24 | 1238 | 276 | 442 | 302 | 2300 |
+| last180d | 2026-06-03 | 48 | 2214 | 338 | 720 | 407 | 4346 |
+| 360d | 2025-12-05 | 94 | 3924 | 391 | 1352 | 587 | 8119 |
+| last720d | 2024-12-10 | 100 | 7031 | 417 | 3031 | 918 | 15122 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for quarkus lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:40:35Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:54:43Z._
