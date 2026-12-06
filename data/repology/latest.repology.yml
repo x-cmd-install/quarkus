@@ -4,7 +4,7 @@
   visiblename: quarkuscli-bin
   version: 3.40.1.1
   origversion: 3.40.1.1-1
-  status: newest
+  status: outdated
   summary: Create projects, manage extensions and perform build and development tasks for Quarkus, the Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM.
   maintainers:
     - azurezeng@aur
@@ -18,12 +18,23 @@
   origversion: null
   status: outdated
   summary: CLI for Quarkus
+- repo: nix_stable_26_11
+  srcname: quarkus
+  visiblename: quarkus-cli
+  version: 3.40.1.1
+  origversion: null
+  status: outdated
+  summary: Kubernetes-native Java framework tailored for GraalVM and HotSpot, crafted from best-of-breed Java libraries and standards
+  maintainers:
+    - contact+git@vinetos.fr
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: quarkus
   visiblename: quarkus-cli
   version: 3.40.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Kubernetes-native Java framework tailored for GraalVM and HotSpot, crafted from best-of-breed Java libraries and standards
   maintainers:
     - contact+git@vinetos.fr
@@ -33,23 +44,11 @@
   subrepo: main
   binname: quarkus-cli
   visiblename: quarkus-cli
-  version: 3.40.1.1
+  version: 3.40.2
   origversion: null
   status: newest
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: quarkus
-  visiblename: quarkus-cli
-  version: 3.22.2
-  origversion: null
-  status: outdated
-  summary: Quarkus is a Kubernetes-native Java framework tailored for GraalVM and HotSpot, crafted from best-of-breed Java libraries and standards
-  maintainers:
-    - vinetosdev@gmail.com
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: nix_stable_24_05
   srcname: quarkus
   visiblename: quarkus-cli
@@ -66,6 +65,18 @@
   srcname: quarkus
   visiblename: quarkus-cli
   version: 3.15.1
+  origversion: null
+  status: outdated
+  summary: Quarkus is a Kubernetes-native Java framework tailored for GraalVM and HotSpot, crafted from best-of-breed Java libraries and standards
+  maintainers:
+    - vinetosdev@gmail.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: quarkus
+  visiblename: quarkus-cli
+  version: 3.22.2
   origversion: null
   status: outdated
   summary: Quarkus is a Kubernetes-native Java framework tailored for GraalVM and HotSpot, crafted from best-of-breed Java libraries and standards
