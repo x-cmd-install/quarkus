@@ -14,13 +14,13 @@ x install quarkus
 
 ## Code insight
 
-Total: **1,911,043** lines of code across **28639** files in the top 5 languages.
+Total: **1,912,106** lines of code across **28653** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,451,411 | 193,484 | 309,288 | 23930 |
-| Xml | 167,664 | 3,020 | 8,332 | 2171 |
-| AsciiDoc | 128,674 | 3,156 | 41,854 | 372 |
+| Java | 1,452,461 | 193,586 | 309,496 | 23940 |
+| Xml | 167,415 | 3,022 | 8,332 | 2174 |
+| AsciiDoc | 128,934 | 3,168 | 41,918 | 373 |
 | JavaScript | 43,868 | 1,549 | 3,499 | 2060 |
 | Json | 40,097 | 0 | 7 | 106 |
 
@@ -43,34 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.40.2` (2026-12-02)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 16,026 · **Forks**: 3,402 · **Open issues**: 21,810 · **Contributors**: 1,310
+- **Stars**: 16,035 · **Forks**: 3,409 · **Open issues**: 21,826 · **Contributors**: 1,312
 
 ## Totals (cumulative)
 
-- **Releases**: 533 · **Merged PRs**: 28819 · **Open PRs**: 485 · **Closed issues**: 19375 · **Open issues**: 2435 · **Commits**: 64745
+- **Releases**: 533 · **Merged PRs**: 28854 · **Open PRs**: 481 · **Closed issues**: 19401 · **Open issues**: 2425 · **Commits**: 64814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 7 | 411 | 129 | 157 | 141 | 723 |
-| last60d | 2026-10-07 | 12 | 884 | 189 | 380 | 234 | 1647 |
-| 90d | 2026-09-07 | 23 | 1278 | 290 | 487 | 294 | 2345 |
-| last180d | 2026-06-09 | 49 | 2278 | 359 | 748 | 394 | 4335 |
-| 360d | 2025-12-11 | 95 | 3997 | 411 | 1395 | 571 | 8197 |
-| last720d | 2024-12-16 | 100 | 7097 | 436 | 3058 | 906 | 15248 |
-
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/quarkus). **1** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `3.40.1.1` | ⚠️ outdated |
+| 30d | 2026-11-08 | 7 | 438 | 126 | 170 | 129 | 791 |
+| last60d | 2026-10-09 | 12 | 880 | 180 | 377 | 215 | 1715 |
+| 90d | 2026-09-09 | 23 | 1295 | 286 | 505 | 284 | 2413 |
+| last180d | 2026-06-11 | 49 | 2275 | 355 | 761 | 383 | 4403 |
+| 360d | 2025-12-13 | 95 | 4018 | 407 | 1414 | 560 | 8265 |
+| last720d | 2024-12-18 | 100 | 7112 | 431 | 3070 | 896 | 15250 |
 
 ## Improve this data
 
@@ -81,4 +73,4 @@ Install metadata for quarkus lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:35:32Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:28:03Z._
