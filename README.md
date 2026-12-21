@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,042 · **Forks**: 3,438 · **Open issues**: 21,950 · **Contributors**: 1,321
+- **Stars**: 16,045 · **Forks**: 3,439 · **Open issues**: 21,951 · **Contributors**: 1,321
 
 ## Totals (cumulative)
 
-- **Releases**: 537 · **Merged PRs**: 29014 · **Open PRs**: 531 · **Closed issues**: 19513 · **Open issues**: 2437 · **Commits**: 65145
+- **Releases**: 537 · **Merged PRs**: 29014 · **Open PRs**: 532 · **Closed issues**: 19513 · **Open issues**: 2438 · **Commits**: 65145
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 385 | 165 | 182 | 137 | 643 |
-| last60d | 2026-10-21 | 13 | 842 | 215 | 362 | 223 | 1666 |
-| 90d | 2026-09-21 | 24 | 1241 | 261 | 562 | 295 | 2422 |
-| last180d | 2026-06-23 | 47 | 2300 | 401 | 839 | 398 | 4387 |
-| 360d | 2025-12-25 | 97 | 4073 | 457 | 1478 | 576 | 8443 |
-| last720d | 2024-12-30 | 100 | 7217 | 482 | 3140 | 915 | 15461 |
+| 30d | 2026-11-21 | 8 | 377 | 166 | 176 | 137 | 643 |
+| last60d | 2026-10-22 | 13 | 826 | 214 | 353 | 215 | 1666 |
+| 90d | 2026-09-22 | 24 | 1229 | 260 | 560 | 294 | 2422 |
+| last180d | 2026-06-24 | 47 | 2288 | 401 | 834 | 394 | 4387 |
+| 360d | 2025-12-26 | 97 | 4063 | 457 | 1477 | 576 | 8443 |
+| last720d | 2024-12-31 | 100 | 7215 | 483 | 3138 | 915 | 15452 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for quarkus lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:01:14Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:48:01Z._
