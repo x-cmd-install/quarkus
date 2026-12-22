@@ -1,19 +1,10 @@
-- repo: scoop
-  subrepo: main
-  binname: quarkus-cli
-  visiblename: quarkus-cli
-  version: 4.0.2
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
 - repo: aur
   srcname: quarkuscli-bin
   binname: quarkuscli-bin
   visiblename: quarkuscli-bin
   version: 4.0.2
   origversion: 4.0.2-1
-  status: newest
+  status: outdated
   summary: Create projects, manage extensions and perform build and development tasks for Quarkus, the Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM.
   maintainers:
     - azurezeng@aur
@@ -25,7 +16,7 @@
   visiblename: quarkus
   version: 4.0.2
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI for Quarkus
 - repo: nix_stable_26_11
   srcname: quarkus
@@ -47,6 +38,15 @@
   summary: Kubernetes-native Java framework tailored for GraalVM and HotSpot, crafted from best-of-breed Java libraries and standards
   maintainers:
     - contact+git@vinetos.fr
+  licenses:
+    - Apache-2.0
+- repo: scoop
+  subrepo: main
+  binname: quarkus-cli
+  visiblename: quarkus-cli
+  version: 4.0.2.1
+  origversion: null
+  status: newest
   licenses:
     - Apache-2.0
 - repo: nix_stable_24_05

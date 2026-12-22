@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 183,
       "digest": "sha256:030a8beeecdcc8e3264a14aaf5116040da998d7719241ea233b60ffd1d5e14b4",
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2026-12-16T10:05:50Z",
       "updated_at": "2026-12-16T10:05:50Z",
       "browser_download_url": "https://github.com/quarkusio/quarkus/releases/download/4.0.2.1/checksums_sha256.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 16688920,
       "digest": "sha256:6bf1535e688a18d9ccaa365c625bcf8908fc0db99ad43622aa527422e0817679",
-      "download_count": 95,
+      "download_count": 113,
       "created_at": "2026-12-16T10:05:51Z",
       "updated_at": "2026-12-16T10:05:52Z",
       "browser_download_url": "https://github.com/quarkusio/quarkus/releases/download/4.0.2.1/quarkus-cli-4.0.2.1.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 16691160,
       "digest": "sha256:0ec9d58a509ffb393a5a366adb611f301a387598f2e564fb9ccbc262aff2d000",
-      "download_count": 989,
+      "download_count": 1131,
       "created_at": "2026-12-16T10:05:52Z",
       "updated_at": "2026-12-16T10:05:55Z",
       "browser_download_url": "https://github.com/quarkusio/quarkus/releases/download/4.0.2.1/quarkus-cli-4.0.2.1.zip"
