@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.0.2.1` (2026-12-16)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 16,059 · **Forks**: 3,461 · **Open issues**: 21,975 · **Contributors**: 1,325
+- **Stars**: 16,063 · **Forks**: 3,467 · **Open issues**: 21,977 · **Contributors**: 1,325
 
 ## Totals (cumulative)
 
-- **Releases**: 537 · **Merged PRs**: 29052 · **Open PRs**: 551 · **Closed issues**: 19528 · **Open issues**: 2447 · **Commits**: 65244
+- **Releases**: 537 · **Merged PRs**: 29054 · **Open PRs**: 552 · **Closed issues**: 19528 · **Open issues**: 2449 · **Commits**: 65248
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 8 | 341 | 178 | 162 | 144 | 738 |
-| last60d | 2026-10-25 | 13 | 837 | 230 | 353 | 220 | 1762 |
-| 90d | 2026-09-25 | 21 | 1241 | 278 | 562 | 306 | 2524 |
-| last180d | 2026-06-27 | 46 | 2304 | 421 | 834 | 403 | 4489 |
-| 360d | 2025-12-29 | 97 | 4095 | 476 | 1485 | 590 | 8545 |
-| last720d | 2025-01-03 | 100 | 7231 | 502 | 3140 | 928 | 15530 |
+| 30d | 2026-11-26 | 6 | 308 | 172 | 120 | 127 | 743 |
+| last60d | 2026-10-27 | 13 | 811 | 231 | 344 | 218 | 1767 |
+| 90d | 2026-09-27 | 21 | 1238 | 277 | 558 | 306 | 2529 |
+| last180d | 2026-06-29 | 46 | 2271 | 420 | 828 | 403 | 4494 |
+| 360d | 2025-12-31 | 97 | 4091 | 477 | 1486 | 590 | 8550 |
+| last720d | 2025-01-05 | 100 | 7229 | 503 | 3139 | 928 | 15499 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for quarkus lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:14:45Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:06:19Z._
