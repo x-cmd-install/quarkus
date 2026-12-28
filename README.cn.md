@@ -48,22 +48,22 @@ x install quarkus
 
 ## 流行度
 
-- **Star**: 16,068 · **Fork**: 3,469 · **开放 issue**: 21,979 · **贡献者**: 1,325
+- **Star**: 16,068 · **Fork**: 3,471 · **开放 issue**: 21,980 · **贡献者**: 1,325
 
 ## 累计统计
 
-- **发布数**: 537 · **已合并 PR**: 29055 · **开放 PR**: 559 · **已关闭 issue**: 19529 · **开放 issue**: 2450 · **提交数**: 65250
+- **发布数**: 537 · **已合并 PR**: 29055 · **开放 PR**: 563 · **已关闭 issue**: 19529 · **开放 issue**: 2451 · **提交数**: 65250
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 6 | 301 | 178 | 103 | 122 | 476 |
-| last60d | 2026-10-28 | 13 | 801 | 238 | 337 | 219 | 1543 |
-| 90d | 2026-09-28 | 21 | 1226 | 284 | 557 | 307 | 2393 |
-| last180d | 2026-06-30 | 46 | 2259 | 426 | 825 | 402 | 4358 |
-| 360d | 2026-01-01 | 97 | 4089 | 484 | 1486 | 592 | 8461 |
-| last720d | 2025-01-06 | 100 | 7220 | 510 | 3136 | 929 | 15498 |
+| 30d | 2026-11-28 | 6 | 301 | 178 | 103 | 121 | 476 |
+| last60d | 2026-10-29 | 12 | 786 | 241 | 329 | 218 | 1543 |
+| 90d | 2026-09-29 | 21 | 1212 | 287 | 554 | 307 | 2393 |
+| last180d | 2026-07-01 | 46 | 2249 | 429 | 822 | 402 | 4358 |
+| 360d | 2026-01-02 | 97 | 4083 | 488 | 1485 | 591 | 8461 |
+| last720d | 2025-01-07 | 100 | 7202 | 514 | 3131 | 927 | 15478 |
 
 ## Release 资产
 
@@ -72,14 +72,6 @@ x install quarkus
 | [checksums_sha256.txt](https://github.com/quarkusio/quarkus/releases/download/4.0.2.1/checksums_sha256.txt) | 183 B | `other` |
 | [quarkus-cli-4.0.2.1.tar.gz](https://github.com/quarkusio/quarkus/releases/download/4.0.2.1/quarkus-cli-4.0.2.1.tar.gz) | 15.9 MiB | `native/unknown` |
 | [quarkus-cli-4.0.2.1.zip](https://github.com/quarkusio/quarkus/releases/download/4.0.2.1/quarkus-cli-4.0.2.1.zip) | 15.9 MiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/quarkus) 上共有 **11** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `4.0.2.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -90,4 +82,4 @@ quarkus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:54:35Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:42:40Z._
